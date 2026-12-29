@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Impana A G N — Portfolio | BCS504L Web Technology Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+</head>
+<body>
+  <div class="bg-orbs" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+  </div>
+
+  <!-- Sticky Navbar -->
+  <header class="site-header no-print">
+    <nav class="navbar" aria-label="Primary Navigation">
+      <a href="index.html" class="brand">Impana A G N</a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation">
+        <span class="hamburger"></span>
+      </button>
+      <ul id="nav-menu" class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html">Bio-data</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page-wrapper">
+    <!-- Hero Section -->
+    <section class="glass-card hero-section" aria-labelledby="hero-title">
+      <span class="course-badge">BCS504L &middot; Web Technology Lab</span>
+      <h1 id="hero-title">Hi, I'm Impana A G N</h1>
+      <p class="hero-lead">
+        Computer Science &amp; Engineering undergraduate at <strong>PESITM, Shivamogga (VTU)</strong>, passionate about crafting clean, responsive web interfaces and practical software solutions.
+      </p>
+      <div class="hero-actions no-print">
+        <a href="resume.html" class="btn btn-primary">View Resume</a>
+        <a href="biodata.html" class="btn btn-secondary">View Bio-data</a>
+        <button type="button" class="btn btn-outline print-btn">Print / Save as PDF</button>
+      </div>
+    </section>
+
+    <!-- Quick Stats Strip -->
+    <section class="stats-strip" aria-label="Quick Academic &amp; Personal Highlights">
+      <div class="stat-card glass-card">
+        <span class="stat-label">Degree</span>
+        <strong class="stat-value">B.E. in CSE</strong>
+        <span class="stat-sub">PESITM, Shivamogga (VTU)</span>
+      </div>
+      <div class="stat-card glass-card">
+        <span class="stat-label">2nd PUC</span>
+        <strong class="stat-value">82%</strong>
+        <span class="stat-sub">Pre-University</span>
+      </div>
+      <div class="stat-card glass-card">
+        <span class="stat-label">SSLC (10th)</span>
+        <strong class="stat-value">77%</strong>
+        <span class="stat-sub">Secondary School</span>
+      </div>
+      <div class="stat-card glass-card">
+        <span class="stat-label">Location</span>
+        <strong class="stat-value">Shivamogga</strong>
+        <span class="stat-sub">Karnataka, India</span>
+      </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section class="glass-card section-block" aria-labelledby="projects-title">
+      <header class="section-header">
+        <h2 id="projects-title">Featured Projects</h2>
+        <p class="section-subtitle">Click on a project to expand or collapse implementation details.</p>
+      </header>
+
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-top">
+            <h3>Student Attendance Tracker</h3>
+            <span class="tag">HTML5 &middot; CSS3 &middot; jQuery</span>
+          </div>
+          <p class="project-summary">
+            A responsive web UI built with HTML5, CSS3, and jQuery to log daily class attendance, filter records, and export a clean summary.
+          </p>
+          <button type="button" class="btn-link toggle-details no-print" aria-expanded="false">
+            View Details
+          </button>
+          <div class="project-details">
+            <ul>
+              <li><strong>Key Features:</strong> Daily present/absent toggles, subject-wise filtering, and instant percentage calculation.</li>
+              <li><strong>Tech Stack:</strong> Semantic HTML5 tables, Flexbox/Grid layout, and jQuery DOM manipulation.</li>
+              <li><strong>Outcome:</strong> Streamlines classroom attendance tracking with a print-ready summary view.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <h3>Library Book Finder</h3>
+            <span class="tag">HTML5 &middot; CSS3 &middot; JavaScript</span>
+          </div>
+          <p class="project-summary">
+            A lightweight catalog interface with instant search, category pills, and status tags built using semantic HTML, CSS, and JavaScript.
+          </p>
+          <button type="button" class="btn-link toggle-details no-print" aria-expanded="false">
+            View Details
+          </button>
+          <div class="project-details">
+            <ul>
+              <li><strong>Key Features:</strong> Real-time keyword filtering, interactive category pills, and Available/Issued status badges.</li>
+              <li><strong>Tech Stack:</strong> Semantic HTML5, responsive CSS3 cards, and vanilla JavaScript array filtering.</li>
+              <li><strong>Outcome:</strong> Enables fast book discovery across mobile and desktop screens without page reloads.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Links -->
+    <section class="glass-card section-block" aria-labelledby="contact-title">
+      <header class="section-header">
+        <h2 id="contact-title">Get in Touch</h2>
+        <p class="section-subtitle">Feel free to reach out for academic collaborations, internships, or web projects.</p>
+      </header>
+      <div class="contact-grid">
+        <a href="mailto:Impanaagn@gmail.com" class="contact-item">
+          <span class="contact-label">Email</span>
+          <strong class="contact-value">Impanaagn@gmail.com</strong>
+        </a>
+        <a href="tel:+917349511093" class="contact-item">
+          <span class="contact-label">Phone</span>
+          <strong class="contact-value">+91 73495 11093</strong>
+        </a>
+        <div class="contact-item">
+          <span class="contact-label">Location</span>
+          <strong class="contact-value">Shivamogga, Karnataka, India</strong>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer no-print">
+    <p>&copy; 2026 Impana A G N &middot; Built for BCS504L Web Technology Lab</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

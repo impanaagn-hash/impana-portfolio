@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume — Impana A G N</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+</head>
+<body>
+  <div class="bg-orbs" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+  </div>
+
+  <!-- Sticky Navbar -->
+  <header class="site-header no-print">
+    <nav class="navbar" aria-label="Primary Navigation">
+      <a href="index.html" class="brand">Impana A G N</a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation">
+        <span class="hamburger"></span>
+      </button>
+      <ul id="nav-menu" class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html">Bio-data</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page-wrapper">
+    <article class="glass-card resume-sheet">
+      <header class="resume-header">
+        <div>
+          <span class="course-badge">Curriculum Vitae</span>
+          <h1>Impana A G N</h1>
+          <p class="resume-meta-line">
+            Shivamogga, Karnataka, India &middot;
+            <a href="mailto:Impanaagn@gmail.com">Impanaagn@gmail.com</a> &middot;
+            <a href="tel:+917349511093">+91 73495 11093</a>
+          </p>
+        </div>
+        <button type="button" class="btn btn-primary print-btn no-print">Print / Save as PDF</button>
+      </header>
+
+      <!-- Career Objective -->
+      <section class="resume-section" aria-labelledby="obj-title">
+        <h2 id="obj-title">Career Objective</h2>
+        <p>
+          Motivated Computer Science and Engineering undergraduate at PESITM, Shivamogga (VTU), seeking opportunities to apply strong fundamentals in Python, front-end web development, and database management to build user-friendly, reliable software applications.
+        </p>
+      </section>
+
+      <!-- Education Table -->
+      <section class="resume-section" aria-labelledby="edu-title">
+        <h2 id="edu-title">Education</h2>
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Qualification</th>
+                <th>Institution / Board</th>
+                <th>Score / Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>B.E. in Computer Science and Engineering</strong></td>
+                <td>PESITM, Shivamogga (VTU)</td>
+                <td>Pursuing</td>
+              </tr>
+              <tr>
+                <td><strong>2nd PUC (Class XII)</strong></td>
+                <td>Department of Pre-University Education, Karnataka</td>
+                <td>82%</td>
+              </tr>
+              <tr>
+                <td><strong>SSLC (Class X)</strong></td>
+                <td>KSEEB, Karnataka</td>
+                <td>77%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Technical Skills -->
+      <section class="resume-section" aria-labelledby="skills-title">
+        <h2 id="skills-title">Technical Skills</h2>
+        <div class="skills-list">
+          <span class="skill-pill">Python</span>
+          <span class="skill-pill">HTML5</span>
+          <span class="skill-pill">CSS3</span>
+          <span class="skill-pill">JavaScript</span>
+          <span class="skill-pill">jQuery</span>
+          <span class="skill-pill">SQL</span>
+          <span class="skill-pill">Git</span>
+        </div>
+      </section>
+
+      <!-- Academic Projects -->
+      <section class="resume-section" aria-labelledby="acad-projects-title">
+        <h2 id="acad-projects-title">Academic Projects</h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-top">
+              <h3>Student Attendance Tracker</h3>
+              <span class="tag">HTML5 &middot; CSS3 &middot; jQuery</span>
+            </div>
+            <p class="project-summary">
+              A responsive web UI built with HTML5, CSS3, and jQuery to log daily class attendance, filter records, and export a clean summary.
+            </p>
+            <button type="button" class="btn-link toggle-details no-print" aria-expanded="false">
+              View Details
+            </button>
+            <div class="project-details">
+              <ul>
+                <li>Implemented dynamic row filtering and real-time attendance percentage calculation.</li>
+                <li>Designed a clean print stylesheet for exporting monthly attendance summaries.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <h3>Library Book Finder</h3>
+              <span class="tag">HTML5 &middot; CSS3 &middot; JavaScript</span>
+            </div>
+            <p class="project-summary">
+              A lightweight catalog interface with instant search, category pills, and status tags built using semantic HTML, CSS, and JavaScript.
+            </p>
+            <button type="button" class="btn-link toggle-details no-print" aria-expanded="false">
+              View Details
+            </button>
+            <div class="project-details">
+              <ul>
+                <li>Built instant keyword search and category pill filtering in vanilla JavaScript.</li>
+                <li>Added clear availability status tags for quick catalog scanning.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer no-print">
+    <p>&copy; 2026 Impana A G N &middot; Built for BCS504L Web Technology Lab</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
